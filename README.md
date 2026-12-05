@@ -9,7 +9,7 @@
 <h3 align="center">🏆 Main Tech Stack</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,angular,react,next,tailwind,java,spring,postgres,docker,supabase,vercel,github,git" alt="HTML, CSS, JavaScript, TypeScript, Node.js, Angular, React, Next.js, Tailwind CSS, Java, Spring Boot, PostgreSQL, Docker, Supabase, Vercel, GitHub, Git" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,angular,react,next,tailwind,java,spring,postgres,docker,supabase,vercel,github,git" alt="HTML, CSS, JavaScript, TypeScript, Node.js, Angular, React, Next.js, Tailwind CSS, PostgreSQL, Docker, Supabase, Vercel, GitHub, Git" />
   </a>
 </p>
 
